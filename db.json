@@ -1,0 +1,309 @@
+{
+  "users": [
+    {
+      "id": "user-ansh",
+      "name": "Ansh Khare",
+      "email": "anshshu2007@road.com",
+      "city": "Bhopal",
+      "isAdmin": true
+    },
+    {
+      "id": "user-411993",
+      "name": "dsfdfdf",
+      "email": "ansh.rootacces04@gmail.com",
+      "city": "Bhopal",
+      "isAdmin": false,
+      "pass": "dfdfdfdf"
+    },
+    {
+      "id": "user-687741",
+      "name": "dsfdfdf",
+      "email": "anshushrivastava2007@gmail.com",
+      "city": "Bhopal",
+      "isAdmin": true,
+      "pass": "dfdfdfdf"
+    },
+    {
+      "id": "user-36198",
+      "name": "ansh",
+      "email": "anshushrivastava207@gmail.com",
+      "city": "Bhopal",
+      "isAdmin": false,
+      "pass": "432007"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "sess-ov9enkmgb7",
+      "userId": "user-ansh",
+      "userName": "Ansh Khare",
+      "email": "anshshu2007@road.com",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+      "ip": "2401:4900:8821:30b6:dd30:f03e:e11a:188e",
+      "city": "Bhopal",
+      "lastActive": "2026-05-21T18:39:02.645Z",
+      "isBlocked": false,
+      "platform": "Linux Developer Terminal"
+    }
+  ],
+  "potholes": [
+    {
+      "id": "pot-1",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "title": "Severe road cavity on Hazratganj Main Crossing",
+      "severity": "Critical",
+      "reportedBy": "Ansh Khare",
+      "reportedAt": "2026-05-21T10:00:00Z",
+      "status": "Active",
+      "city": "Lucknow"
+    },
+    {
+      "id": "pot-2",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "title": "Heavy water-logging cracks near Bandra Sea Link Bypass",
+      "severity": "High",
+      "reportedBy": "Rohan Deshmukh",
+      "reportedAt": "2026-05-21T12:30:00Z",
+      "status": "Active",
+      "city": "Mumbai"
+    },
+    {
+      "id": "pot-3",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "title": "Broken road lane divider near MG Road Metro Station",
+      "severity": "Medium",
+      "reportedBy": "Karthik Raja",
+      "reportedAt": "2026-05-21T14:15:00Z",
+      "status": "Active",
+      "city": "Bengaluru"
+    },
+    {
+      "id": "pot-4",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "title": "Deep asphalt trench on Connaught Place Outer Ring Bypass",
+      "severity": "High",
+      "reportedBy": "Suresh Mehra",
+      "reportedAt": "2026-05-21T16:40:00Z",
+      "status": "Active",
+      "city": "Delhi"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-11-534",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "type": "Police Patrol Assist Requested",
+      "vehicle": "Driver Hatchback Companion",
+      "phone": "+91 98390 11223",
+      "message": "Hijack or crash panic coordinate alerted in Lucknow",
+      "severity": "Critical",
+      "status": "Pending",
+      "timestamp": "2026-05-21T18:26:04.738Z",
+      "city": "Lucknow"
+    },
+    {
+      "id": "alert-10-735",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "type": "Police Patrol Assist Requested",
+      "vehicle": "Driver Hatchback Companion",
+      "phone": "+91 98390 11223",
+      "message": "Hijack or crash panic coordinate alerted in Lucknow",
+      "severity": "Critical",
+      "status": "Pending",
+      "timestamp": "2026-05-21T18:26:04.532Z",
+      "city": "Lucknow"
+    },
+    {
+      "id": "alert-9-719",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "type": "Police Patrol Assist Requested",
+      "vehicle": "Driver Hatchback Companion",
+      "phone": "+91 98390 11223",
+      "message": "Hijack or crash panic coordinate alerted in Lucknow",
+      "severity": "Critical",
+      "status": "Pending",
+      "timestamp": "2026-05-21T18:26:04.377Z",
+      "city": "Lucknow"
+    },
+    {
+      "id": "alert-8-939",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "type": "Police Patrol Assist Requested",
+      "vehicle": "Driver Hatchback Companion",
+      "phone": "+91 98390 11223",
+      "message": "Hijack or crash panic coordinate alerted in Lucknow",
+      "severity": "Critical",
+      "status": "Pending",
+      "timestamp": "2026-05-21T18:26:04.089Z",
+      "city": "Lucknow"
+    },
+    {
+      "id": "alert-7-473",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "type": "Severe Engine Smoking Accident",
+      "vehicle": "Driver Hatchback Companion",
+      "phone": "+91 98390 11223",
+      "message": "Vehicle broke down on highway flyover in Lucknow",
+      "severity": "Critical",
+      "status": "Pending",
+      "timestamp": "2026-05-21T18:26:03.540Z",
+      "city": "Lucknow"
+    },
+    {
+      "id": "alert-6-637",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "type": "Severe Engine Smoking Accident",
+      "vehicle": "Driver Hatchback Companion",
+      "phone": "+91 98390 11223",
+      "message": "Vehicle broke down on highway flyover in Lucknow",
+      "severity": "Critical",
+      "status": "Pending",
+      "timestamp": "2026-05-21T18:26:03.368Z",
+      "city": "Lucknow"
+    },
+    {
+      "id": "alert-5-791",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "type": "Severe Engine Smoking Accident",
+      "vehicle": "Driver Hatchback Companion",
+      "phone": "+91 98390 11223",
+      "message": "Vehicle broke down on highway flyover in Lucknow",
+      "severity": "Critical",
+      "status": "Pending",
+      "timestamp": "2026-05-21T18:26:02.876Z",
+      "city": "Lucknow"
+    },
+    {
+      "id": "alert-4-474",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "type": "Medical Trauma Emergency",
+      "vehicle": "Driver Hatchback Companion",
+      "phone": "+91 98390 11223",
+      "message": "Cardiac or driving injury coordinate reported in Lucknow",
+      "severity": "Critical",
+      "status": "Pending",
+      "timestamp": "2026-05-21T18:26:00.891Z",
+      "city": "Lucknow"
+    },
+    {
+      "id": "alert-3-727",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "type": "Police Patrol Assist Requested",
+      "vehicle": "Driver Hatchback Companion",
+      "phone": "+91 98390 11223",
+      "message": "Hijack or crash panic coordinate alerted in Lucknow",
+      "severity": "Critical",
+      "status": "Resolved",
+      "timestamp": "2026-05-21T18:04:15.537Z",
+      "city": "Lucknow"
+    },
+    {
+      "id": "alert-2-950",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "type": "Police Patrol Assist Requested",
+      "vehicle": "Driver Hatchback Companion",
+      "phone": "+91 98390 11223",
+      "message": "Hijack or crash panic coordinate alerted in Lucknow",
+      "severity": "Critical",
+      "status": "Pending",
+      "timestamp": "2026-05-21T18:04:12.806Z",
+      "city": "Lucknow"
+    },
+    {
+      "id": "alert-1",
+      "lat": 26.85,
+      "lng": 80.95,
+      "type": "Crash Accident Collision",
+      "vehicle": "Sedan (UP-32-AA-4444)",
+      "phone": "+91 91111 22222",
+      "message": "Bystander reporting head-on collision. Local police alerted directly.",
+      "severity": "Critical",
+      "status": "Pending",
+      "timestamp": "2026-05-21T17:10:00Z",
+      "city": "Lucknow"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "drv-1",
+      "name": "Arjun Yadav",
+      "phone": "+91 98390 12345",
+      "service": "Heavy Lift Crane Recovery",
+      "status": "Active",
+      "vehicleNo": "UP-32-CR-1122",
+      "city": "Lucknow"
+    },
+    {
+      "id": "drv-2",
+      "name": "Pradeep Kulkarni",
+      "phone": "+91 99220 54321",
+      "service": "Towing Flatbed Vehicle Support",
+      "status": "Active",
+      "vehicleNo": "MH-12-FL-8900",
+      "city": "Mumbai"
+    },
+    {
+      "id": "drv-3",
+      "name": "Sudhindra Rao",
+      "phone": "+91 94480 98765",
+      "service": "Fuel Delivery & Mechanics",
+      "status": "Active",
+      "vehicleNo": "KA-03-ME-9090",
+      "city": "Bengaluru"
+    }
+  ],
+  "bookings": [],
+  "carpools": [
+    {
+      "id": "cp-1",
+      "route": "Hazratganj to Indira Nagar Ring Bypass",
+      "driver": "Vikas Bajpai",
+      "seats": 3,
+      "seatsAvailable: ": 3,
+      "seatsAvailable": 3,
+      "time": "06:15 PM Daily Commute",
+      "fare": "₹90/seat",
+      "vehicle": "Maruti Baleno (UP-32-AA-9999)",
+      "city": "Lucknow"
+    },
+    {
+      "id": "cp-2",
+      "route": "Andheri West to Bandra Kurla Complex (BKC)",
+      "driver": "Shivani Iyer",
+      "seats": 4,
+      "seatsAvailable": 3,
+      "time": "09:00 AM Office Commute",
+      "fare": "₹150/seat",
+      "vehicle": "Hyundai Creta (MH-02-CD-5678)",
+      "city": "Mumbai"
+    },
+    {
+      "id": "cp-3",
+      "route": "Whitefield to Koramangala Outer Ring",
+      "driver": "Madhav Murthy",
+      "seats": 3,
+      "seatsAvailable": 2,
+      "time": "08:45 AM Shift Commute",
+      "fare": "₹160/seat",
+      "vehicle": "Honda Amaze (KA-05-XY-1234)",
+      "city": "Bengaluru"
+    }
+  ],
+  "blacklistedEmails": [],
+  "blacklistedIPs": [],
+  "systemHalted": false
+}
